@@ -1,0 +1,33 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Java ###
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+### Maven ###
+target/
+
+### Gradle ###
+.gradle/
+build/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Environment variables ###
+.env
+
+### Database configs (opcional si tienes credenciales) ###
+config.properties
